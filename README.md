@@ -19,7 +19,7 @@ python Project.py
 
 ## Contributors
 
-- Joory Ali Aldossary
+- Joory Aldossary
 - Kholod Alattas
 - Ruaa Alghamdi
 - Sara Alotaybi
