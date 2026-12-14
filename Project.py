@@ -114,12 +114,11 @@ def isscissor():
 
 # Developers window
 class Developer:
-    def __init__(self, name, id):
+    def __init__(self, name):
         self.name = name
-        self.id = id
 
     def printInfo(self):
-        return f"Name: {self.name}\nID: {self.id}"
+        return f"Name: {self.name}"
 
 
 def developers():
@@ -127,11 +126,11 @@ def developers():
     w.geometry("300x300")
     w.title("Developers")
     developers_list = [
-        Developer("Joory aldossary", 2230007045),
-        Developer("Kholod alattas", 2230002818),
-        Developer("Ruaa alghamdi", 2230004331),
-        Developer("Sara alotaybi", 2230004623),
-        Developer("Lujain alhmoud", 2230001895)
+        Developer("Joory aldossary"),
+        Developer("Kholod alattas"),
+        Developer("Ruaa alghamdi"),
+        Developer("Sara alotaybi"),
+        Developer("Lujain alhmoud")
     ]
     t = tk.Text(w)
     for dev in developers_list:
